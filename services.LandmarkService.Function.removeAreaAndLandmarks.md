@@ -1,0 +1,23 @@
+[osta](../wiki/modules) / [services/LandmarkService](../wiki/services.LandmarkService) / removeAreaAndLandmarks
+
+# Function: removeAreaAndLandmarks()
+
+> **removeAreaAndLandmarks**(`areaId`): `Promise`\<`void`\>
+
+Removes an area and its associated landmarks from the database.
+
+## Parameters
+
+• **areaId**: `number`
+
+The ID of the area to remove.
+
+## Returns
+
+`Promise`\<`void`\>
+
+A Promise that resolves when the removal is complete.
+
+## Source
+
+[services/LandmarkService.d.ts:22](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/LandmarkService.d.ts#L22)
