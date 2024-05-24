@@ -30,4 +30,6 @@
 - [MarketplaceService](../wiki/services.MarketplaceService)
 - [TripService](../wiki/services.TripService)
 
+### types
+
 - [types](../wiki/types)

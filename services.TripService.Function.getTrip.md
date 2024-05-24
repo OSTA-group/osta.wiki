@@ -14,4 +14,4 @@ A promise that resolves with the trip object.
 
 ## Source
 
-[services/TripService.d.ts:12](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/TripService.d.ts#L12)
+[services/TripService.d.ts:12](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/TripService.d.ts#L12)

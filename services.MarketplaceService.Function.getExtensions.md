@@ -14,4 +14,4 @@ A promise that resolves with an array of marketplace extensions.
 
 ## Source
 
-[services/MarketplaceService.d.ts:12](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/MarketplaceService.d.ts#L12)
+[services/MarketplaceService.d.ts:12](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/MarketplaceService.d.ts#L12)

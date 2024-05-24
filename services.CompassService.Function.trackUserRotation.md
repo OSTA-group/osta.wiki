@@ -14,4 +14,4 @@ A promise that resolves when the devices rotation is getting tracked.
 
 ## Source
 
-[services/CompassService.d.ts:10](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/CompassService.d.ts#L10)
+[services/CompassService.d.ts:10](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/CompassService.d.ts#L10)

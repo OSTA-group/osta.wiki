@@ -21,7 +21,7 @@ Constant for area object store name.
 
 #### Source
 
-[databases/IdbStorage.d.ts:25](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/databases/IdbStorage.d.ts#L25)
+[databases/IdbStorage.d.ts:25](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IdbStorage.d.ts#L25)
 
 ***
 
@@ -33,7 +33,7 @@ Database name constant.
 
 #### Source
 
-[databases/IdbStorage.d.ts:13](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/databases/IdbStorage.d.ts#L13)
+[databases/IdbStorage.d.ts:13](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IdbStorage.d.ts#L13)
 
 ***
 
@@ -45,7 +45,7 @@ Constant for extension object store name.
 
 #### Source
 
-[databases/IdbStorage.d.ts:31](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/databases/IdbStorage.d.ts#L31)
+[databases/IdbStorage.d.ts:31](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IdbStorage.d.ts#L31)
 
 ***
 
@@ -57,4 +57,4 @@ Constant for landmark object store name.
 
 #### Source
 
-[databases/IdbStorage.d.ts:19](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/databases/IdbStorage.d.ts#L19)
+[databases/IdbStorage.d.ts:19](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IdbStorage.d.ts#L19)
