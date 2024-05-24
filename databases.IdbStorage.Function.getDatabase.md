@@ -2,16 +2,16 @@
 
 # Function: getDatabase()
 
-> **getDatabase**(): `IDBPDatabase`\<[`Landmark`](../wiki/types.Type.Landmark)\>
+> **getDatabase**(): `IDBPDatabase`\<[`Landmark`](../wiki/types#landmark)\>
 
 Retrieves the IDB database instance.
 
 ## Returns
 
-`IDBPDatabase`\<[`Landmark`](../wiki/types.Type.Landmark)\>
+`IDBPDatabase`\<[`Landmark`](../wiki/types#landmark)\>
 
 The IDB database instance.
 
 ## Source
 
-[databases/IdbStorage.d.ts:43](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/databases/IdbStorage.d.ts#L43)
+[databases/IdbStorage.d.ts:43](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/databases/IdbStorage.d.ts#L43)

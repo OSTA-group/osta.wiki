@@ -2,7 +2,7 @@
 
 # Function: installExtension()
 
-> **installExtension**(`type`, `params`): `Promise`\<[`Extension`](../wiki/types.Type.Extension)\>
+> **installExtension**(`type`, `params`): `Promise`\<[`Extension`](../wiki/types#extension-1)\>
 
 Installs an extension of the specified type.
 
@@ -10,15 +10,15 @@ Installs an extension of the specified type.
 
 • **type**: `string`
 
-{string} The type of the extension to install.
+The type of the extension to install.
 
-• **params**: [`MarketplaceExtension`](../wiki/types.Type.MarketplaceExtension)
+• **params**: [`MarketplaceExtension`](../wiki/types#marketplaceextension)
 
-{MarketplaceExtension} Parameters required for installing the adapter.
+Parameters required for installing the adapter.
 
 ## Returns
 
-`Promise`\<[`Extension`](../wiki/types.Type.Extension)\>
+`Promise`\<[`Extension`](../wiki/types#extension-1)\>
 
 A Promise resolving to the extension object to be installed.
 
@@ -28,4 +28,4 @@ Error if the adapter for the specified type is not found.
 
 ## Source
 
-[adapter/TypeAdapter.d.ts:29](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/adapter/TypeAdapter.d.ts#L29)
+[adapter/TypeAdapter.d.ts:29](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/adapter/TypeAdapter.d.ts#L29)

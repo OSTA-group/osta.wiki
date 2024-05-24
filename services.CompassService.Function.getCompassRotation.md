@@ -14,4 +14,4 @@ Current rotation, or 0 if not tracked.
 
 ## Source
 
-[services/CompassService.d.ts:16](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/CompassService.d.ts#L16)
+[services/CompassService.d.ts:16](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/CompassService.d.ts#L16)

@@ -10,19 +10,19 @@ Registers an adapter with the specified methods.
 
 • **type**: `string`
 
-{string} The type of the adapter.
+The type of the adapter.
 
 • **extensionDownload**
 
-{(params: MarketplaceExtension) => Promise<Extension>} A function that downloads an extension from a marketplace.
+A function that downloads an extension from a marketplace.
 
 • **extensionUninstall**
 
-{(params: Extension) => Promise<void>} A function that uninstalls an extension.
+A function that uninstalls an extension.
 
 • **landmarkDownload**
 
-{(params: AdapterMethodParameters) => Promise<SourceLandmark[]>} A function that downloads landmarks associated with a source.
+A function that downloads landmarks associated with a source.
 
 ## Returns
 
@@ -30,4 +30,4 @@ Registers an adapter with the specified methods.
 
 ## Source
 
-[adapter/TypeAdapter.d.ts:20](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/adapter/TypeAdapter.d.ts#L20)
+[adapter/TypeAdapter.d.ts:20](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/adapter/TypeAdapter.d.ts#L20)

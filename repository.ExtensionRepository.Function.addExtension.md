@@ -8,7 +8,7 @@ Adds an extension to the database.
 
 ## Parameters
 
-• **extension**: [`Extension`](../wiki/types.Type.Extension)
+• **extension**: [`Extension`](../wiki/types#extension-1)
 
 The extension object to be added.
 
@@ -20,4 +20,4 @@ A Promise that resolves when the operation is complete.
 
 ## Source
 
-[repository/ExtensionRepository.d.ts:19](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/repository/ExtensionRepository.d.ts#L19)
+[repository/ExtensionRepository.d.ts:19](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/repository/ExtensionRepository.d.ts#L19)

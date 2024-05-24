@@ -8,7 +8,7 @@ Adds a new area to the database.
 
 ## Parameters
 
-• **area**: [`Area`](../wiki/types.Type.Area)
+• **area**: [`Area`](../wiki/types#area)
 
 The area that will be added.
 
@@ -20,4 +20,4 @@ A promise that resolves when the area has been added.
 
 ## Source
 
-[repository/AreaRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/repository/AreaRepository.d.ts#L13)
+[repository/AreaRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/repository/AreaRepository.d.ts#L13)

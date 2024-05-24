@@ -24,4 +24,4 @@ Error Will throw an error if the extension cannot be found or there is an issue 
 
 ## Source
 
-[services/ExtensionService.d.ts:23](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/ExtensionService.d.ts#L23)
+[services/ExtensionService.d.ts:23](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/ExtensionService.d.ts#L23)

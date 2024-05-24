@@ -2,7 +2,7 @@
 
 # Function: executeAdapter()
 
-> **executeAdapter**(`type`, `params`): `Promise`\<[`SourceLandmark`](../wiki/types.Type.SourceLandmark)[]\>
+> **executeAdapter**(`type`, `params`): `Promise`\<[`SourceLandmark`](../wiki/types#sourcelandmark)[]\>
 
 Executes the extension type adapter for the specifed adapter type and extension.
 
@@ -10,15 +10,15 @@ Executes the extension type adapter for the specifed adapter type and extension.
 
 • **type**: `string`
 
-{string} The type of the adapter to execute.
+The type of the adapter to execute.
 
-• **params**: [`AdapterMethodParameters`](../wiki/types.Type.AdapterMethodParameters)
+• **params**: [`AdapterMethodParameters`](../wiki/types#adaptermethodparameters)
 
-{Extension} The extension to be executed.
+The extension to be executed.
 
 ## Returns
 
-`Promise`\<[`SourceLandmark`](../wiki/types.Type.SourceLandmark)[]\>
+`Promise`\<[`SourceLandmark`](../wiki/types#sourcelandmark)[]\>
 
 A Promise resolving to an array of landmarks associated with the source.
 
@@ -28,4 +28,4 @@ Error if the adapter for the specified type is not found.
 
 ## Source
 
-[adapter/TypeAdapter.d.ts:47](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/adapter/TypeAdapter.d.ts#L47)
+[adapter/TypeAdapter.d.ts:47](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/adapter/TypeAdapter.d.ts#L47)

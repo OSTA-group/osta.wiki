@@ -8,7 +8,7 @@ Adds a landmark to the database. Before adding the landmark it will calculate an
 
 ## Parameters
 
-• **landmark**: [`Landmark`](../wiki/types.Type.Landmark)
+• **landmark**: [`Landmark`](../wiki/types#landmark)
 
 The landmark object to be added.
 
@@ -20,4 +20,4 @@ A Promise that resolves when the operation is completed.
 
 ## Source
 
-[repository/LandmarkRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/repository/LandmarkRepository.d.ts#L13)
+[repository/LandmarkRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/repository/LandmarkRepository.d.ts#L13)

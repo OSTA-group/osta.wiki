@@ -8,7 +8,7 @@ Changes the configuration for a given extension.
 
 ## Parameters
 
-• **extension**: [`Extension`](../wiki/types.Type.Extension)
+• **extension**: [`Extension`](../wiki/types#extension-1)
 
 The extension to change the configuration for.
 
@@ -28,4 +28,4 @@ Error Will throw an error if there is an issue setting the configuration values 
 
 ## Source
 
-[services/ExtensionService.d.ts:39](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/ExtensionService.d.ts#L39)
+[services/ExtensionService.d.ts:39](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/ExtensionService.d.ts#L39)

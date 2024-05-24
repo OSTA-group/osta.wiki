@@ -12,7 +12,7 @@ Downloads landmarks for a new area by calling all extensions that have been conf
 
 The name of the area.
 
-• **boundingBox**: [`BoundingBox`](../wiki/types.Type.BoundingBox)
+• **boundingBox**: [`BoundingBox`](../wiki/types#boundingbox-1)
 
 The bounding box for the area.
 
@@ -28,4 +28,4 @@ A promise that resolves when the landmarks are downloaded and saved.
 
 ## Source
 
-[services/LandmarkService.d.ts:15](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/LandmarkService.d.ts#L15)
+[services/LandmarkService.d.ts:15](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/LandmarkService.d.ts#L15)

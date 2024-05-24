@@ -8,7 +8,7 @@ Downloads a new extension from the marketplace.
 
 ## Parameters
 
-• **extension**: [`MarketplaceExtension`](../wiki/types.Type.MarketplaceExtension)
+• **extension**: [`MarketplaceExtension`](../wiki/types#marketplaceextension)
 
 The new extension to download.
 
@@ -24,4 +24,4 @@ Error Will throw an error if the extension fails to be downloaded.
 
 ## Source
 
-[services/ExtensionService.d.ts:15](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/services/ExtensionService.d.ts#L15)
+[services/ExtensionService.d.ts:15](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/services/ExtensionService.d.ts#L15)

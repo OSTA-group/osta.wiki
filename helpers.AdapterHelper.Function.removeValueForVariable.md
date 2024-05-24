@@ -8,7 +8,7 @@ Removes the value of a variable for a specifiec extension.
 
 ## Parameters
 
-• **extension**: [`Extension`](../wiki/types.Type.Extension)
+• **extension**: [`Extension`](../wiki/types#extension-1)
 
 The extension for which to remove the variable.
 
@@ -24,4 +24,4 @@ A Promise that resolves when the variable value is removed.
 
 ## Source
 
-[helpers/AdapterHelper.d.ts:33](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/helpers/AdapterHelper.d.ts#L33)
+[helpers/AdapterHelper.d.ts:33](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/helpers/AdapterHelper.d.ts#L33)

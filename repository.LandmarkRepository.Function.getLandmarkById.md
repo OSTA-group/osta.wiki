@@ -2,7 +2,7 @@
 
 # Function: getLandmarkById()
 
-> **getLandmarkById**(`id`): `Promise`\<[`Landmark`](../wiki/types.Type.Landmark)\>
+> **getLandmarkById**(`id`): `Promise`\<[`Landmark`](../wiki/types#landmark)\>
 
 Retrieves a landmark from the database by its ID.
 
@@ -14,10 +14,10 @@ The ID of the landmark to retrieve.
 
 ## Returns
 
-`Promise`\<[`Landmark`](../wiki/types.Type.Landmark)\>
+`Promise`\<[`Landmark`](../wiki/types#landmark)\>
 
 A Promise that resolves with the retrieved landmark.
 
 ## Source
 
-[repository/LandmarkRepository.d.ts:20](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/repository/LandmarkRepository.d.ts#L20)
+[repository/LandmarkRepository.d.ts:20](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/repository/LandmarkRepository.d.ts#L20)

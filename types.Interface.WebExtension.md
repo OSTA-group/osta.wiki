@@ -6,13 +6,13 @@ Represents a web extension.
 
 ## Extends
 
-- [`Extension`](../wiki/types.Type.Extension)
+- [`Extension`](../wiki/types#extension-1)
 
 ## Properties
 
 ### configurationVariables
 
-> **configurationVariables**: `undefined` \| [`ExtensionConfigurationVariable`](../wiki/types.Type.ExtensionConfigurationVariable)[]
+> **configurationVariables**: `undefined` \| [`ExtensionConfigurationVariable`](../wiki/types#extensionconfigurationvariable)[]
 
 #### Inherited from
 
@@ -20,7 +20,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:111](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L111)
+[types.d.ts:111](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L111)
 
 ***
 
@@ -34,7 +34,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:110](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L110)
+[types.d.ts:110](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L110)
 
 ***
 
@@ -48,7 +48,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:103](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L103)
+[types.d.ts:103](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L103)
 
 ***
 
@@ -62,7 +62,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:104](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L104)
+[types.d.ts:104](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L104)
 
 ***
 
@@ -76,7 +76,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:107](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L107)
+[types.d.ts:107](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L107)
 
 ***
 
@@ -90,7 +90,7 @@ Represents a web extension.
 
 #### Source
 
-[types.d.ts:106](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L106)
+[types.d.ts:106](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L106)
 
 ***
 
@@ -102,7 +102,7 @@ Indicates whether the extension is filterable by URL.
 
 #### Source
 
-[types.d.ts:194](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L194)
+[types.d.ts:194](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L194)
 
 ***
 
@@ -116,7 +116,7 @@ Indicates whether the extension is filterable by URL.
 
 #### Source
 
-[types.d.ts:109](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L109)
+[types.d.ts:109](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L109)
 
 ***
 
@@ -130,7 +130,7 @@ Indicates whether the extension is filterable by URL.
 
 #### Source
 
-[types.d.ts:105](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L105)
+[types.d.ts:105](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L105)
 
 ***
 
@@ -144,4 +144,4 @@ Indicates whether the extension is filterable by URL.
 
 #### Source
 
-[types.d.ts:108](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/types.d.ts#L108)
+[types.d.ts:108](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/types.d.ts#L108)

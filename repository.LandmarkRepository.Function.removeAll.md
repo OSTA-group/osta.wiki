@@ -8,7 +8,7 @@ Removes the specified landmarks from the database.
 
 ## Parameters
 
-• **landmarksToRemove**: [`Landmark`](../wiki/types.Type.Landmark)[]
+• **landmarksToRemove**: [`Landmark`](../wiki/types#landmark)[]
 
 An array of `Landmark` objects to remove.
 
@@ -20,4 +20,4 @@ A Promise that resolves when the removal is complete.
 
 ## Source
 
-[repository/LandmarkRepository.d.ts:58](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/repository/LandmarkRepository.d.ts#L58)
+[repository/LandmarkRepository.d.ts:58](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/repository/LandmarkRepository.d.ts#L58)

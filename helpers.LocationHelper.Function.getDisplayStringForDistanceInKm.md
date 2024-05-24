@@ -8,11 +8,11 @@ Generates a display string for the distance between two locations in kilometers 
 
 ## Parameters
 
-• **location1**: [`Location`](../wiki/types.Type.Location)
+• **location1**: [`Location`](../wiki/types#location-1)
 
 The first location.
 
-• **location2**: [`Location`](../wiki/types.Type.Location)
+• **location2**: [`Location`](../wiki/types#location-1)
 
 The second location.
 
@@ -24,4 +24,4 @@ A string representing the distance between the two locations, with appropriate u
 
 ## Source
 
-[helpers/LocationHelper.d.ts:22](https://github.com/BauwenDR/osta/blob/49f4a2ee793b6f4a548981791ab98d18b3c758fe/src/helpers/LocationHelper.d.ts#L22)
+[helpers/LocationHelper.d.ts:22](https://github.com/BauwenDR/osta/blob/40e018431d9e715e2c4037cd1e2326d33f485c3d/src/helpers/LocationHelper.d.ts#L22)
