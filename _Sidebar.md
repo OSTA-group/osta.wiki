@@ -4,6 +4,11 @@
 
 - [TypeAdapter](../wiki/adapter.TypeAdapter)
 
+### api
+
+- [ExtensionApi](../wiki/api.ExtensionApi)
+- [MarketplaceApi](../wiki/api.MarketplaceApi)
+
 ### databases
 
 - [IdbStorage](../wiki/databases.IdbStorage)
@@ -27,9 +32,6 @@
 - [ExtensionService](../wiki/services.ExtensionService)
 - [LandmarkService](../wiki/services.LandmarkService)
 - [LocationService](../wiki/services.LocationService)
-- [MarketplaceService](../wiki/services.MarketplaceService)
 - [TripService](../wiki/services.TripService)
-
-### types
 
 - [types](../wiki/types)

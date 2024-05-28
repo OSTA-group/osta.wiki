@@ -14,4 +14,4 @@ The IDB database instance.
 
 ## Source
 
-[databases/IdbStorage.d.ts:43](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IdbStorage.d.ts#L43)
+[databases/IdbStorage.d.ts:43](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/databases/IdbStorage.d.ts#L43)

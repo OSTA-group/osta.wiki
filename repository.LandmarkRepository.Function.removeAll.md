@@ -20,4 +20,4 @@ A Promise that resolves when the removal is complete.
 
 ## Source
 
-[repository/LandmarkRepository.d.ts:58](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/repository/LandmarkRepository.d.ts#L58)
+[repository/LandmarkRepository.d.ts:58](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/repository/LandmarkRepository.d.ts#L58)

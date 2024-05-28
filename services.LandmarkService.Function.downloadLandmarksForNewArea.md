@@ -28,4 +28,4 @@ A promise that resolves when the landmarks are downloaded and saved.
 
 ## Source
 
-[services/LandmarkService.d.ts:15](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/LandmarkService.d.ts#L15)
+[services/LandmarkService.d.ts:15](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/services/LandmarkService.d.ts#L15)

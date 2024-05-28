@@ -24,4 +24,4 @@ A string representing the distance between the two locations, with appropriate u
 
 ## Source
 
-[helpers/LocationHelper.d.ts:22](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/helpers/LocationHelper.d.ts#L22)
+[helpers/LocationHelper.d.ts:22](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/LocationHelper.d.ts#L22)

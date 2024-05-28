@@ -5,16 +5,17 @@
 > **calculateAngleInDegrees**(`location1`, `location2`): `number`
 
 Calculates the angle in degrees between two locations.
+The order of the 2 locations matters, the first location is the origin and the second location is the destination.
 
 ## Parameters
 
 • **location1**: [`Location`](../wiki/types#location-1)
 
-The first location.
+The first locations (origin location).
 
 • **location2**: [`Location`](../wiki/types#location-1)
 
-The second location.
+The second location (destination location).
 
 ## Returns
 
@@ -24,4 +25,4 @@ The angle in degrees between the two locations.
 
 ## Source
 
-[helpers/LocationHelper.d.ts:30](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/helpers/LocationHelper.d.ts#L30)
+[helpers/LocationHelper.d.ts:31](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/LocationHelper.d.ts#L31)

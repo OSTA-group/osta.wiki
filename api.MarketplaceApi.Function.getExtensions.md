@@ -1,4 +1,4 @@
-[osta](../wiki/modules) / [services/MarketplaceService](../wiki/services.MarketplaceService) / getExtensions
+[osta](../wiki/modules) / [api/MarketplaceApi](../wiki/api.MarketplaceApi) / getExtensions
 
 # Function: getExtensions()
 
@@ -14,4 +14,4 @@ A promise that resolves with an array of marketplace extensions.
 
 ## Source
 
-[services/MarketplaceService.d.ts:12](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/MarketplaceService.d.ts#L12)
+[api/MarketplaceApi.d.ts:12](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/api/MarketplaceApi.d.ts#L12)

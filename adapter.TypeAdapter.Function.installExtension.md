@@ -28,4 +28,4 @@ Error if the adapter for the specified type is not found.
 
 ## Source
 
-[adapter/TypeAdapter.d.ts:29](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/adapter/TypeAdapter.d.ts#L29)
+[adapter/TypeAdapter.d.ts:29](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/adapter/TypeAdapter.d.ts#L29)

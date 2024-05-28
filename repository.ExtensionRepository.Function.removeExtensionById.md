@@ -20,4 +20,4 @@ A promise that resolves when the extension is successfully removed.
 
 ## Source
 
-[repository/ExtensionRepository.d.ts:33](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/repository/ExtensionRepository.d.ts#L33)
+[repository/ExtensionRepository.d.ts:33](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/repository/ExtensionRepository.d.ts#L33)

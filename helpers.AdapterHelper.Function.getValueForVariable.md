@@ -28,4 +28,4 @@ Error the variable is not found for the specified source.
 
 ## Source
 
-[helpers/AdapterHelper.d.ts:16](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/helpers/AdapterHelper.d.ts#L16)
+[helpers/AdapterHelper.d.ts:16](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/AdapterHelper.d.ts#L16)

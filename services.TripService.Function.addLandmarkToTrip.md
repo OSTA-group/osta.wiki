@@ -20,4 +20,4 @@ A promise that resolves when the landmark is added to the trip.
 
 ## Source
 
-[services/TripService.d.ts:19](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/services/TripService.d.ts#L19)
+[services/TripService.d.ts:19](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/services/TripService.d.ts#L19)

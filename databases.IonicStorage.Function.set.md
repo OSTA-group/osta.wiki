@@ -24,4 +24,4 @@ A promise that resolves when the value is successfully set.
 
 ## Source
 
-[databases/IonicStorage.d.ts:34](https://github.com/BauwenDR/osta/blob/70335d4274a7f46e9fbefe35b0f1028eba45ee98/src/databases/IonicStorage.d.ts#L34)
+[databases/IonicStorage.d.ts:34](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/databases/IonicStorage.d.ts#L34)

@@ -3,6 +3,8 @@
 ## Modules
 
 - [adapter/TypeAdapter](../wiki/adapter.TypeAdapter)
+- [api/ExtensionApi](../wiki/api.ExtensionApi)
+- [api/MarketplaceApi](../wiki/api.MarketplaceApi)
 - [databases/IdbStorage](../wiki/databases.IdbStorage)
 - [databases/IonicStorage](../wiki/databases.IonicStorage)
 - [helpers/AdapterHelper](../wiki/helpers.AdapterHelper)
@@ -15,6 +17,5 @@
 - [services/ExtensionService](../wiki/services.ExtensionService)
 - [services/LandmarkService](../wiki/services.LandmarkService)
 - [services/LocationService](../wiki/services.LocationService)
-- [services/MarketplaceService](../wiki/services.MarketplaceService)
 - [services/TripService](../wiki/services.TripService)
 - [types](../wiki/types)
