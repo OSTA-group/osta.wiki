@@ -20,4 +20,4 @@ The bounding circle with radius in kilometers and center coordinates.
 
 ## Source
 
-[helpers/LocationHelper.d.ts:38](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/LocationHelper.d.ts#L38)
+[helpers/LocationHelper.d.ts:38](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/helpers/LocationHelper.d.ts#L38)

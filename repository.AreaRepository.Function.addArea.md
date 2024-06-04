@@ -20,4 +20,4 @@ A promise that resolves when the area has been added.
 
 ## Source
 
-[repository/AreaRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/repository/AreaRepository.d.ts#L13)
+[repository/AreaRepository.d.ts:13](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/repository/AreaRepository.d.ts#L13)

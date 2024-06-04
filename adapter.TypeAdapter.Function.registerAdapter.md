@@ -30,4 +30,4 @@ A function that downloads landmarks associated with a source.
 
 ## Source
 
-[adapter/TypeAdapter.d.ts:20](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/adapter/TypeAdapter.d.ts#L20)
+[adapter/TypeAdapter.d.ts:20](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/adapter/TypeAdapter.d.ts#L20)

@@ -14,4 +14,4 @@ A promise that resolves when the storage is successfully cleared.
 
 ## Source
 
-[databases/IonicStorage.d.ts:47](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/databases/IonicStorage.d.ts#L47)
+[databases/IonicStorage.d.ts:47](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/databases/IonicStorage.d.ts#L47)

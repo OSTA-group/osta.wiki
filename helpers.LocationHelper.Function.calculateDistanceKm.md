@@ -24,4 +24,4 @@ The distance between the two locations in kilometers.
 
 ## Source
 
-[helpers/LocationHelper.d.ts:14](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/LocationHelper.d.ts#L14)
+[helpers/LocationHelper.d.ts:14](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/helpers/LocationHelper.d.ts#L14)

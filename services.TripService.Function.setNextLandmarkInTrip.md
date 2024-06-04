@@ -16,4 +16,4 @@ A promise that resolves when the next landmark is shown or the trip is completed
 
 ## Source
 
-[services/TripService.d.ts:54](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/services/TripService.d.ts#L54)
+[services/TripService.d.ts:54](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/services/TripService.d.ts#L54)

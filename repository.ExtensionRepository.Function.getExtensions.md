@@ -14,4 +14,4 @@ A Promise that resolves with an array of Extension objects.
 
 ## Source
 
-[repository/ExtensionRepository.d.ts:12](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/repository/ExtensionRepository.d.ts#L12)
+[repository/ExtensionRepository.d.ts:12](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/repository/ExtensionRepository.d.ts#L12)

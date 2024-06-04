@@ -14,4 +14,4 @@ A promise that resolves once the user's location is tracked.
 
 ## Source
 
-[services/LocationService.d.ts:12](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/services/LocationService.d.ts#L12)
+[services/LocationService.d.ts:12](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/services/LocationService.d.ts#L12)

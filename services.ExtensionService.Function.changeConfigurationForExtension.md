@@ -28,4 +28,4 @@ Error Will throw an error if there is an issue setting the configuration values 
 
 ## Source
 
-[services/ExtensionService.d.ts:39](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/services/ExtensionService.d.ts#L39)
+[services/ExtensionService.d.ts:39](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/services/ExtensionService.d.ts#L39)

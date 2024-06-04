@@ -26,7 +26,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:111](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L111)
+[types.d.ts:113](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L113)
 
 ***
 
@@ -40,7 +40,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:110](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L110)
+[types.d.ts:112](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L112)
 
 ***
 
@@ -54,7 +54,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:103](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L103)
+[types.d.ts:105](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L105)
 
 ***
 
@@ -68,7 +68,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:104](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L104)
+[types.d.ts:106](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L106)
 
 ***
 
@@ -82,7 +82,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:107](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L107)
+[types.d.ts:109](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L109)
 
 ***
 
@@ -96,7 +96,7 @@ Represents a web extension.
 
 ###### Source
 
-[types.d.ts:106](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L106)
+[types.d.ts:108](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L108)
 
 ***
 
@@ -108,7 +108,7 @@ Indicates whether the extension is filterable by URL.
 
 ###### Source
 
-[types.d.ts:194](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L194)
+[types.d.ts:196](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L196)
 
 ***
 
@@ -122,7 +122,7 @@ Indicates whether the extension is filterable by URL.
 
 ###### Source
 
-[types.d.ts:109](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L109)
+[types.d.ts:111](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L111)
 
 ***
 
@@ -136,7 +136,7 @@ Indicates whether the extension is filterable by URL.
 
 ###### Source
 
-[types.d.ts:105](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L105)
+[types.d.ts:107](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L107)
 
 ***
 
@@ -150,7 +150,7 @@ Indicates whether the extension is filterable by URL.
 
 ###### Source
 
-[types.d.ts:108](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L108)
+[types.d.ts:110](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L110)
 
 ## Type Aliases
 
@@ -180,7 +180,7 @@ extension Defines the extension that should be used.
 
 #### Source
 
-[types.d.ts:182](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L182)
+[types.d.ts:184](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L184)
 
 ***
 
@@ -206,7 +206,7 @@ Represents a downloaded area.
 
 #### Source
 
-[types.d.ts:84](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L84)
+[types.d.ts:86](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L86)
 
 ***
 
@@ -228,7 +228,7 @@ Represents a bounding box with top-left and bottom-right coordinates.
 
 #### Source
 
-[types.d.ts:171](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L171)
+[types.d.ts:173](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L173)
 
 ***
 
@@ -250,7 +250,7 @@ Represents a downloaded area.
 
 #### Source
 
-[types.d.ts:161](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L161)
+[types.d.ts:163](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L163)
 
 ***
 
@@ -300,7 +300,7 @@ Represents an extension.
 
 #### Source
 
-[types.d.ts:102](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L102)
+[types.d.ts:104](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L104)
 
 ***
 
@@ -334,7 +334,7 @@ Represents a marketplace extension configuration variable.
 
 #### Source
 
-[types.d.ts:148](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L148)
+[types.d.ts:150](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L150)
 
 ***
 
@@ -349,6 +349,10 @@ Represents a landmark.
 ##### area
 
 > **area**: `string`
+
+##### distance?
+
+> `optional` **distance**: `number`
 
 ##### id
 
@@ -376,7 +380,7 @@ Represents a landmark.
 
 #### Source
 
-[types.d.ts:16](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L16)
+[types.d.ts:17](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L17)
 
 ***
 
@@ -398,7 +402,7 @@ Represents a geographical location.
 
 #### Source
 
-[types.d.ts:57](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L57)
+[types.d.ts:59](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L59)
 
 ***
 
@@ -452,7 +456,7 @@ Represents an extension as downloaded from the marketplace.
 
 #### Source
 
-[types.d.ts:127](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L127)
+[types.d.ts:129](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L129)
 
 ***
 
@@ -478,7 +482,7 @@ Represents information about a landmark from a specific source.
 
 #### Source
 
-[types.d.ts:46](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L46)
+[types.d.ts:48](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L48)
 
 ***
 
@@ -512,7 +516,7 @@ Represents a geographical landmark with associated metadata. This type is used a
 
 #### Source
 
-[types.d.ts:70](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L70)
+[types.d.ts:72](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L72)
 
 ***
 
@@ -542,4 +546,4 @@ Represents a trip.
 
 #### Source
 
-[types.d.ts:33](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/types.d.ts#L33)
+[types.d.ts:35](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/types.d.ts#L35)

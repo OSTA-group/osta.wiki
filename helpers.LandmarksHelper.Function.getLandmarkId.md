@@ -20,4 +20,4 @@ The unique identifier for the landmark.
 
 ## Source
 
-[helpers/LandmarksHelper.d.ts:13](https://github.com/BauwenDR/osta/blob/8292a17fa2944e4a693d0de381f514d581bd82d6/src/helpers/LandmarksHelper.d.ts#L13)
+[helpers/LandmarksHelper.d.ts:13](https://github.com/BauwenDR/osta/blob/7ca375fb330095e9ba48a042ef26a3a161791fa2/src/helpers/LandmarksHelper.d.ts#L13)
