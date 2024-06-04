@@ -11,8 +11,13 @@ Our mobile app works with IndexedDb for offline storage and is made with React u
 3. Check Landmarks: double check if the landmarks are in the area and type is correct
 4. Save the area
 
+![image](https://github.com/OSTA-group/osta/assets/65725037/dad4923c-6632-485f-9de9-89def0e03d03)
+
 ## Marketplace
 For the marketplace we have a frontend which is mainly a promotional page for our project but it also shows the extensions that can be downloaded from the app with more details. Our Marketplace is made with React Bootstrap frontend and a Java Spring backend for the storing of our extensions. The app communicates with the backend to get all available extensions.
+
+![image](https://github.com/OSTA-group/osta/assets/65725037/31928b12-c2f4-4cc0-9046-12a1d077147f)
+
 
 ## Extensions
 The extensions project is where the list of all verified extensions is put. The marketplace API will base its backend on this repository. Pull requests are meant to add or remove extensions from the marketplace.
